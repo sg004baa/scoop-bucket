@@ -1,19 +1,19 @@
 {
-    "version": "0.1.14",
+    "version": "0.1.15",
     "description": "sg004baa's GPU-accelerated WezTerm fork with cursor trail and smear effects",
     "homepage": "https://github.com/sg004baa/wezterm",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.14/wezterm.exe",
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.14/wezterm-gui.exe",
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.14/wezterm-mux-server.exe"
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm.exe",
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm-gui.exe",
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm-mux-server.exe"
             ],
             "hash": [
-                "f38a3f371ba3f7c7f2d7bb22fcff819a522afdab61461689f690214c19057c54",
-                "175c688b0357af83502fca451b62337e463015d5c943522c74342416f87fe935",
-                "6b6704aac7078750f730346d229def1228e388c95f813e138e24a8c8f8e5a8c5"
+                "208e0c6428c78972ed6bb707dc5581681fd39bf1f574f6511ddd1a06bcf39819",
+                "6664a2e871ab8937d2f809e88a1ccf6f26e5e808fc8ea88789c6ec256b7ca256",
+                "501067df4f1b3f6632c039704ad610b9b6c55304b91dcb52cf0d3b923da5121e"
             ]
         }
     },
