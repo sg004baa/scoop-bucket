@@ -8,12 +8,16 @@
             "url": [
                 "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm.exe",
                 "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm-gui.exe",
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm-mux-server.exe"
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm-mux-server.exe",
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/conpty.dll",
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/OpenConsole.exe"
             ],
             "hash": [
                 "208e0c6428c78972ed6bb707dc5581681fd39bf1f574f6511ddd1a06bcf39819",
                 "6664a2e871ab8937d2f809e88a1ccf6f26e5e808fc8ea88789c6ec256b7ca256",
-                "501067df4f1b3f6632c039704ad610b9b6c55304b91dcb52cf0d3b923da5121e"
+                "501067df4f1b3f6632c039704ad610b9b6c55304b91dcb52cf0d3b923da5121e",
+                "375bfb0479b6c53836ab307e3f9fd17bedbd733f2e9690943d0f12e72fb80777",
+                "55b18996761c88c351820e82508e05ab0ec2194aeead20724fdfaeedec076ef4"
             ]
         }
     },
@@ -38,7 +42,9 @@
                 "url": [
                     "https://github.com/sg004baa/wezterm/releases/download/v$version/wezterm.exe",
                     "https://github.com/sg004baa/wezterm/releases/download/v$version/wezterm-gui.exe",
-                    "https://github.com/sg004baa/wezterm/releases/download/v$version/wezterm-mux-server.exe"
+                    "https://github.com/sg004baa/wezterm/releases/download/v$version/wezterm-mux-server.exe",
+                    "https://github.com/sg004baa/wezterm/releases/download/v$version/conpty.dll",
+                    "https://github.com/sg004baa/wezterm/releases/download/v$version/OpenConsole.exe"
                 ]
             }
         }
