@@ -1,21 +1,21 @@
 {
-    "version": "0.1.15",
+    "version": "0.1.16",
     "description": "sg004baa's GPU-accelerated WezTerm fork with cursor trail and smear effects",
     "homepage": "https://github.com/sg004baa/wezterm",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm.exe",
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm-gui.exe",
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/wezterm-mux-server.exe",
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/conpty.dll",
-                "https://github.com/sg004baa/wezterm/releases/download/v0.1.15/OpenConsole.exe"
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.16/wezterm.exe",
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.16/wezterm-gui.exe",
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.16/wezterm-mux-server.exe",
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.16/conpty.dll",
+                "https://github.com/sg004baa/wezterm/releases/download/v0.1.16/OpenConsole.exe"
             ],
             "hash": [
-                "208e0c6428c78972ed6bb707dc5581681fd39bf1f574f6511ddd1a06bcf39819",
-                "6664a2e871ab8937d2f809e88a1ccf6f26e5e808fc8ea88789c6ec256b7ca256",
-                "501067df4f1b3f6632c039704ad610b9b6c55304b91dcb52cf0d3b923da5121e",
+                "bdbdeb9a923cc4c74eabc809e82443306e895964e26ec158a110a3f7fda25b39",
+                "31e0f9181296fd9fd9bdb6ed1c0e7649fa1f3bdefc545d23ee9143a4967c416a",
+                "a147ed8a21b974adefe04c173a512ab03f68807c0c57bd3e1bf47dfdae5a1a24",
                 "375bfb0479b6c53836ab307e3f9fd17bedbd733f2e9690943d0f12e72fb80777",
                 "55b18996761c88c351820e82508e05ab0ec2194aeead20724fdfaeedec076ef4"
             ]
